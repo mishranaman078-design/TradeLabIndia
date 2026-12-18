@@ -17,6 +17,10 @@ npm run build      # makes dist/index.html (single file)
 npm test           # 13 calculation tests (plain Node)
 ```
 
+## Builds
+- `npm run build` makes ONE self-contained `dist/index.html` (double-click it, or drag it onto Netlify).
+- On Vercel (it sets `VERCEL=1`) the same command makes a normal multi-file build, which loads faster.
+
 ## Demo accounts
 Register any demo account, or press **Try the demo account** (demo@tradelab.in / demo123).
 Each account has its own data in `localStorage`.

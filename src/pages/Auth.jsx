@@ -20,7 +20,7 @@ export default function Auth() {
     } catch (x) { setErr(x.message) }
   }
   return (
-    <div className="auth">
+    <main className="auth" id="content">
       <section className="auth-hero">
         <div className="brand big"><Logo size={44} /><b>TradeLab</b></div>
         <h1>Learn Investing.<br /><span className="grad">Practice Trading.</span><br />Risk Nothing.</h1>
@@ -58,6 +58,6 @@ export default function Auth() {
           <p className="tiny"><Icon name="lock" size={12} /> Demo only. Your data stays in this browser. Do not use a real password.</p>
         </div>
       </section>
-    </div>
+    </main>
   )
 }
