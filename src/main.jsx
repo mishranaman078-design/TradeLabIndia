@@ -1,6 +1,6 @@
 import React from 'react'
 import { createRoot } from 'react-dom/client'
-import '@fontsource-variable/inter'
+import './fonts.css'
 import './styles.css'
 import { AppProvider } from './store/AppContext.jsx'
 import App from './App.jsx'
