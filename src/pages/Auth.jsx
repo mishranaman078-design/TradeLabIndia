@@ -43,7 +43,7 @@ export default function Auth() {
             <button role="tab" aria-selected={mode === 'register'} id="tab-register" className={mode === 'register' ? 'on' : ''} onClick={() => { setMode('register'); setErr('') }}>Register</button>
           </div>
           <h2>{mode === 'login' ? 'Welcome back' : 'Create your demo account'}</h2>
-          <p className="muted">{mode === 'login' ? 'Log in to continue practising.' : 'You will receive ₹10,00,000 virtual capital instantly.'}</p>
+          <p className="muted">{mode === 'login' ? 'Log in to continue practising.' : 'Takes a few seconds. Virtual money only, no real money involved.'}</p>
           <form onSubmit={submit} noValidate>
             {mode === 'register' && (
               <label>Full name<input id="reg-name" data-testid="reg-name" autoComplete="name" value={f.name} onChange={set('name')} placeholder="e.g. Naman Mishra" /></label>
@@ -51,7 +51,7 @@ export default function Auth() {
             <label>Email<input id={mode === 'login' ? 'login-email' : 'reg-email'} data-testid="email" type="email" autoComplete="email" value={f.email} onChange={set('email')} placeholder="you@college.edu" /></label>
             <label>Demo password<input id={mode === 'login' ? 'login-password' : 'reg-password'} data-testid="password" type="password" autoComplete={mode === 'login' ? 'current-password' : 'new-password'} value={f.password} onChange={set('password')} placeholder="At least 6 characters" /></label>
             {err && <div className="form-err" role="alert" id="auth-error"><Icon name="alert" size={16} /> {err}</div>}
-            <button id="btn-submit-auth" className="btn primary block" type="submit">{mode === 'login' ? 'Log in' : 'Create account & get ₹10,00,000'}</button>
+            <button id="btn-submit-auth" className="btn primary block" type="submit">{mode === 'login' ? 'Log in' : 'Create account'}</button>
           </form>
           <div className="or"><span>or</span></div>
           <button id="btn-demo-login" className="btn ghost block" onClick={() => login(S.ensureDemoUser())}><Icon name="play" size={14} /> Try the demo account</button>
