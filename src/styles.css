@@ -250,7 +250,15 @@ body.touring { overscroll-behavior: contain; }
   .more-sheet { display: block; position: fixed; inset: 0; z-index: 590; background: rgba(3, 7, 16, .55); } .more-sheet > div { position: absolute; left: 10px; right: 10px; bottom: 76px; background: #12203b; border: 1px solid var(--line2); border-radius: 18px; padding: 8px; box-shadow: var(--shadow); animation: rise .2s both; } .more-sheet button { width: 100%; display: flex; gap: 12px; align-items: center; padding: 13px 12px; background: none; border: 0; border-radius: 11px; font-weight: 600; text-align: left; } .more-sheet button:hover { background: rgba(127, 155, 255, .1); }
   .practice { bottom: 78px; right: 10px; left: 10px; transform: none; width: auto; max-width: none; } .pr-body { max-height: 46vh; }
   .toasts { top: 10px; right: 10px; left: 10px; width: auto; }
-  .auth { grid-template-columns: 1fr; } .auth-hero { padding: 34px 22px 8px; gap: 16px; } .hero-card { display: none; }
+  /* one column: logo, then the Log in / Register card, then the "about" text below it */
+  .auth { display: flex; flex-direction: column; min-height: 100vh; }
+  .auth-hero { display: contents; }
+  .auth-hero > * { padding-left: 22px; padding-right: 22px; }
+  .auth-hero > .brand { order: 0; padding: 26px 22px 4px; }
+  .auth-card-wrap { order: 1; padding: 14px 18px 26px; }
+  .auth-hero > :not(.brand) { order: 2; margin: 0; }
+  .auth-hero h1 { padding-top: 14px; margin-bottom: 14px; } .auth-hero .lead { margin-bottom: 14px; } .auth-hero .hero-points { margin-bottom: 14px; } .auth-hero .tiny { padding-bottom: 34px; }
+  .hero-card { display: none; }
   .help-cards { grid-template-columns: 1fr; }
 }
 @media (max-width: 760px) {
